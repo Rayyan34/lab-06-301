@@ -1,1 +1,11 @@
-# lab-06-301
+# CMPUT 301 : Lab 6
+
+## Student Details
+
+- **Full Name:** `Rayyan Khan`
+- **CCID:** `rayyan2`
+
+## References and Resources
+
+List any resources used here, or simply put `N/A` if not applicable.
+N/A
